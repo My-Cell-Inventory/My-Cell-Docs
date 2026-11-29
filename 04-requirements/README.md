@@ -15,3 +15,4 @@ Organiza los requisitos funcionales, no funcionales, historias de usuario y su t
 ## Historias de usuario de base de datos
 
 - [Backlog de historias de usuario de My-Cell-DB](backlog-my-cell-db.md)
+- [HU-DB-001 · Sesiones y Dueño Principal inicial](hu-db-001.md)
