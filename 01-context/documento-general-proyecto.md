@@ -40,6 +40,10 @@ El frontend web consume la API REST de FastAPI por HTTP y JSON. El backend valid
 | My-Cell-Backend | API, autenticación, autorización, reglas de negocio y transacciones en una aplicación Python con FastAPI, organizada por módulos. |
 | My-Cell-Frontend | Interfaz web en React y TypeScript con formularios, tablas, navegación por rol y temas claro y oscuro. |
 
+### Entorno local con Docker
+
+MY CELL usará **Docker** para ejecutar los componentes del proyecto en contenedores. **Docker Compose** coordinará el arranque local de PostgreSQL, Liquibase y el backend FastAPI, y permitirá levantar el frontend en un contenedor cuando se configure. El volumen de PostgreSQL conservará los datos entre reinicios, y Liquibase aplicará los cambios del esquema antes de que el backend utilice la base de datos.
+
 ### Organización de la base de datos
 
 - `01_ddl/` contiene esquemas, tablas, restricciones, índices y vistas.
