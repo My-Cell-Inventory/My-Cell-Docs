@@ -11,3 +11,7 @@ Organiza los requisitos funcionales, no funcionales, historias de usuario y su t
 - [Requisitos funcionales y reglas de negocio](functional.md)
 - [Requisitos no funcionales](non-functional.md)
 - [Diccionario de datos completo del MVP · SRS v1.2](data-dictionary.md)
+
+## Historias de usuario de base de datos
+
+- [Backlog de historias de usuario de My-Cell-DB](backlog-my-cell-db.md)
