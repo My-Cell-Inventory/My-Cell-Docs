@@ -98,7 +98,7 @@ La unidad de entrega es sesiones y dueño principal inicial. Se verifica con fix
 #### Detalle técnico
 
 - **Reglas y responsabilidades.** Documento y correo únicos según diccionario; semilla completa con #2, una sola vez y hash suministrado por entorno sin secreto versionado. FastAPI verifica credenciales, renueva actividad y aplica expiración.
-- **Archivos y orden.** `01_ddl/03_tables/hu-db-001.yaml`. Integrar después de los prerrequisitos de BD. Evidencia en `tests/constraints/hu-db-001.md` como ficha de casos, con prueba automatizada junto a ella.
+- **Archivos y orden.** `01_ddl/03_tables/0000changelog.yaml` incluye `001_create_identity_tables.sql`. Integrar después de los prerrequisitos de BD. Evidencia en `tests/constraints/hu-db-001.md` como ficha de casos, con prueba automatizada junto a ella.
 - **Datos iniciales.** Usar fixtures aislados de prueba. Esta historia no incorpora semillas propias.
 - **Modelo afectado.** `usuario` (nueva), `sesion` (nueva).
   - `usuario` · `id_usuario` BIGINT [PK], `numero_documento` VARCHAR(20) [UK], `nombres` VARCHAR(80), `apellidos` VARCHAR(80), `email` VARCHAR(120) [UK], `contrasena_hash` TEXT, `id_local` BIGINT [FK, opcional, → local], `activo` BOOLEAN, `creado_en` TIMESTAMPTZ, `creado_por` BIGINT [FK, opcional, → usuario].
