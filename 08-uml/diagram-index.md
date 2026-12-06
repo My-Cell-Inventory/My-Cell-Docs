@@ -14,3 +14,16 @@ Este plan define la secuencia para modelar el comportamiento y los datos del MVP
 | 8 | MER y diagrama ER | Definir el modelo entidad-relación (MER) y representarlo en el diagrama ER. Mostrar las entidades persistentes, sus claves, relaciones y cardinalidades. |
 
 Al elaborar cada entregable, indica de qué caso de uso o RF parte. Guarda los archivos en las carpetas de [fuentes editables](diagrams/source/README.md) y [exportaciones](diagrams/exports/README.md), según corresponda.
+
+## Diagramas registrados
+
+| Diagrama | Tipo | Referencia |
+| --- | --- | --- |
+| Diagramas de casos de uso del MVP de MY CELL | Casos de uso | [Ver los diagramas de casos de uso en Google Drive](https://drive.google.com/file/d/1crknSn2f4_yJcCooH0gF7Rk925qNBy9K/view?usp=sharing) |
+| Tablero de priorización de MY CELL | Priorización de casos de uso | [Abrir tablero en Claude](https://claude.ai/artifact/CyW6F5KXKASgzYUtaJHeCS) · [Archivo HTML](diagrams/exports/tablero-priorizacion-my-cell.html) |
+| Diagrama de actividades de MY CELL | Actividad | [Ver el diagrama en Google Drive](https://drive.google.com/file/d/1xk0R3M2os1-ztKDA7OPRayBu6HVXVKGF/view?usp=sharing) |
+| Diagrama de secuencia de MY CELL | Secuencia | [Ver el diagrama en Google Drive](https://drive.google.com/file/d/1OdxisakzvcdQj-t7NMnDvZRUGsuGGV8F/view?usp=sharing) |
+| Diagrama de transición de estados de MY CELL | Transición de estados | [Ver el diagrama en Google Drive](https://drive.google.com/file/d/1WYFgxKDreh5wzRbe61E3TENfvQ3RA3EG/view?usp=sharing) |
+| Diagrama de dominio de MY CELL | Dominio | [Ver el diagrama en Google Drive](https://drive.google.com/file/d/1nDB0cw9PyXsh10L_mLP9PqI1Mc6hCD3m/view?usp=sharing) |
+| Diagrama de clases de MY CELL | Clases | [Ver el diagrama en Google Drive](https://drive.google.com/file/d/184AfMINJnbckkAVorgWFXX9G3cjGl9Ca/view?usp=sharing) |
+| Modelo Entidad-Relación de MY CELL | MER | [Ver el diagrama en Google Drive](https://drive.google.com/file/d/1Nb-7lo13z74isHJBvHpFSr2_tPaYbU_P/view?usp=sharing) |
